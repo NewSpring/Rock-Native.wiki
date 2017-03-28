@@ -27,3 +27,13 @@ This project is written in React/React Native because we :heart: Javascript and 
 1. Remove the build directory based on the platform you are running. ie `ios/build` or `android/build` to ensure that no old data is being added.
 2. If you're getting the red screen of death that doesn't point directly to code in the project then most likely there is a problem with a package (babel) that could be causing issues between platforms (native vs web). Try removing presets from the `.babelrc` one by one until you see a change.
 3. You can start the React Native server without cache with `./node_modules/react-native/packager/packager.sh start --resetCache`.
+
+### Xcode
+
+Xcode is for iOS development and can be alot to manage. 
+
+##### Troubleshooting Steps
+1. Delete Preference Files `~/Library/Preferences/com.apple.dt.****`
+2. You can use Fastlane to remove and install simulators: `fastlane snapshot reset_simulators`
+3. Reinstall Xcode
+(This isn't an exhaustive list but we should add more steps when appropriate)

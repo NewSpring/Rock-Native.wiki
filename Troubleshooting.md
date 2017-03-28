@@ -19,7 +19,7 @@ NVM is a node version manager to ease the process of adding/testing version of N
 3. Reinstall the version of node you are trying to run.
 4. Reinstall NVM entirely. (Probably not the source of your problem though).
 
-### React && React Native
+### React and React Native
 
 This project is written in React/React Native because we :heart: Javascript and React. That being said there could be issues with both frameworks.
 

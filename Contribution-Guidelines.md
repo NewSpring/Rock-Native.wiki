@@ -135,4 +135,4 @@ with each commit helps the reviewer to understand what you're changing.
 
 ## License
 
-By contributing to Holtzman, you agree that your contributions will be licensed under its MIT license.
+By contributing to Rock-Native, you agree that your contributions will be licensed under its MIT license.

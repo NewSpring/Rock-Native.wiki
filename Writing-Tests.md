@@ -50,8 +50,8 @@ These are the equivalent to loading up a page in the browser and interacting wit
 
 We haven't set up a standard way for running these tests locally, but you can still do it if you wish by running selenium locally. [Selenium-Standalone](https://www.npmjs.com/package/selenium-standalone) is a package that you can download and run to start up a selenium server on your machine. Then, you can change the WebDriver utility (`/src/util/WebDriver.js`) to point to your local selenium server.
 
-`yarn test-all` will run all unit and integration tests locally
-`yarn test-int` will run all integration tests locally
+- `yarn test-all` will run all unit and integration tests locally
+- `yarn test-int` will run all integration tests locally
 
 ## Native integration tests
 

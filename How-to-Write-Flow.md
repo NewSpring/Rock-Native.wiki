@@ -21,4 +21,4 @@ Official Flow website: https://flow.org/
 IDE Flow Add-Ons:
 * Atom: https://github.com/AtomLinter/linter-flow
 * VSCode:
-* Vim:
+* Vim: https://github.com/flowtype/vim-flow

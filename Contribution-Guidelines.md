@@ -27,7 +27,7 @@ Rock-Native is NewSpring's open sourced project to build apps for the web, iOS, 
 Our team works 100% off of Github, and it should always remain updated with what is currently
 in active development.
 
-### `Master` is unsafe
+### `master` is unsafe
 
 Our team works off of individual feature branches which eventually get merged into
 `master` before being deployed. Since this is the case, the `master` branch may at

@@ -1,4 +1,4 @@
-Hopefully you never have to use these steps but if you get stuck trying to fix something.
+Hopefully you never have to use these steps, but if you get stuck trying to fix something here are some things you can try.
 
 ### Yarn
 

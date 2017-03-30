@@ -35,7 +35,7 @@ times contain bugs or API changes that haven't been fully communicated or tested
 and may break older versions of the app.
 
 We will do our best to keep `master` in working order, with all tests passing. For
-a stable release of the app, you can always explore our past and current [releases](https://github.com/NewSpring/Rock-Native/releases)
+a stable release of the app, you can always explore our past and current [releases](https://github.com/NewSpring/Rock-Native/releases).
 
 ### Pull Requests
 

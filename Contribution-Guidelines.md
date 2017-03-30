@@ -5,7 +5,7 @@ Rock-Native is NewSpring's open sourced project to build apps for the web, iOS, 
 **Table of Contents**
 
 [How we work](#how-we-work)
-  * [master is unsafe](#master-is-unsafe)
+  * [Master is unsafe](#master-is-unsafe)
   * [Pull Requests](#pull-requests)
 
 [How can I contribute?](#how-can-i-contribute)
@@ -27,11 +27,11 @@ Rock-Native is NewSpring's open sourced project to build apps for the web, iOS, 
 Our team works 100% off of Github, and it should always remain updated with what is currently
 in active development.
 
-### `master` is unsafe
+### `Master` is unsafe
 
 Our team works off of individual feature branches which eventually get merged into
 `master` before being deployed. Since this is the case, the `master` branch may at
-some times contain bugs or API changes that haven't been fully communicated or tested,
+times contain bugs or API changes that haven't been fully communicated or tested,
 and may break older versions of the app.
 
 We will do our best to keep `master` in working order, with all tests passing. For
@@ -80,12 +80,10 @@ the same reason.
 
 1. Fork the repo and create your branch from `master`.
 2. **Describe your test plan in your commit.** If you've added code that should be tested, add tests in `__tests__` subfolders.
-3. Ensure tests pass on Travis. These automatically run when opening a
-pull request.
+3. Ensure tests pass on Travis. These automatically run when opening a pull request.
 4. Make sure your code lints (`yarn lint`).
 5. Make sure your code is typed using flow (`yarn flow`).
-6. Rebase your code to master (`git rebase`). Stating one-line intentions along
-with each commit helps the reviewer to understand what you're changing.
+6. Rebase your code to master (`git rebase`). Stating one-line intentions along with each commit helps the reviewer to understand what you're changing.
 
 ## Style Guide
 
